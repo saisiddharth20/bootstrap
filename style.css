@@ -1,0 +1,121 @@
+body{
+    background-color: lightblue;
+}
+h1{
+    color: red;
+    font-size: 50px;
+}
+#paragraph{
+    text-decoration: underline;
+}
+.intro{
+    color: white;
+}
+/*font-family changes*/
+h1,h2,h3,h4,h5,h6
+{
+    font-family: 'Akronim';
+}
+/* style image*/
+.image{
+    display: block;
+    margin: 20px auto 20px auto;
+    width: 50%;
+}
+/*margin and padding*/
+.example{
+    margin: 20px;
+    padding: 20px;
+    background-color:orange;
+}
+/* image style*/
+.style{
+    border: 5px solid red;
+    width: 50%;
+    margin: 50px auto;
+    text-align: center;
+    display: block;
+}
+.style:hover{
+    border-color:5px dashed red;
+    border-radius: 20px;
+    box-shadow: 30px 10px 18px;
+}
+.text-shadow{
+ text-shadow: 1px 1px 4px red; 
+} 
+
+.text-center{
+    text-align: center;
+}
+
+.bg-image{
+    background-image: url("wolfgang-1958-station-8558516.jpg");
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 200px 0px;
+    
+}
+.bg-image h2{
+    color: white;
+    font-size: 50px;
+}
+
+.parallax{
+    height:50vh;
+    background-image: url("istockphoto-1373240601-1024x1024.jpg");
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+
+}
+.parallax-content{
+    position:relative;
+    top: 50%;
+    transform: translateY(-50%);
+    text-align: center;
+    color: white;
+    padding: 50px;
+    font-size: 50px;
+}
+.gradient-bg{
+    background-image: linear-gradient(to right, tomato, orange);
+    padding: 100px;
+    font-size: 30px;
+}
+.myform{
+    background-color: tomato;
+    color: #f7f7f7;
+    padding: 50px;
+    width: 50%;
+    margin: 0 auto;
+    border-radius: 20px;
+}
+.myform label{
+    display: block;
+    margin-bottom: 10px;
+}
+.myform input[type="text"],
+.myform input[type="email"],
+.myform input[type="password"]{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    color: #000;
+}
+.myform button{
+    cursor: pointer;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 12px;
+    background-color: #fff;
+    color: tomato;
+    font-weight: bold;
+}
+.centered{
+    text-align:center;
+    display:block;
+}
